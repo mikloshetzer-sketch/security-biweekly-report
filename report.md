@@ -9,8 +9,8 @@
 Balkán – Közép- és Kelet-Európa – Közel-Kelet  
 Balkans – Central and Eastern Europe – Middle East  
 
-Készítés dátuma: 2026-12-07  
-Date of issue: 2026-12-07  
+Készítés dátuma: 2026-12-15  
+Date of issue: 2026-12-15  
 
 Terjesztés: Nyilvános elemzés  
 Distribution: Public analysis  
@@ -23,21 +23,21 @@ Prepared by: toresvonalak.blog
 # 1. Vezetői összefoglaló
 ## Executive Summary
 
-Az aktuális ciklusban a monitoring rendszer **544 biztonsági relevanciájú eseményt** azonosított a vizsgált régiókban. A Balkánból **451**, Közép- és Kelet-Európából **3**, a Közel-Kelethez kapcsolódó streamből pedig **90** tétel került a rendszerbe.
+Az aktuális ciklusban a monitoring rendszer **606 biztonsági relevanciájú eseményt** azonosított a vizsgált régiókban. A Balkánból **520**, Közép- és Kelet-Európából **1**, a Közel-Kelethez kapcsolódó streamből pedig **85** tétel került a rendszerbe.
 
-In the current cycle, the monitoring system identified **544 security-relevant items** across the observed regions. Of these, **451** were linked to the Balkans, **3** to Central and Eastern Europe, and **90** to the Middle East stream.
+In the current cycle, the monitoring system identified **606 security-relevant items** across the observed regions. Of these, **520** were linked to the Balkans, **1** to Central and Eastern Europe, and **85** to the Middle East stream.
 
 Az összkép alapján nem egyetlen domináns válságpont rajzolódik ki, hanem több párhuzamos nyomáspont: politikai polarizáció, lokalizált biztonsági incidensek, információs nyomásgyakorlás és stratégiai bizonytalanság.
 
 The overall picture does not suggest a single dominant crisis point, but rather multiple parallel pressure areas: political polarization, localized security incidents, information pressure and strategic uncertainty.
 
-**Balkán:** A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, biztonságpolitikai és katonai… A jelenlegi folyamatok rövid távon nem utalnak fegyveres konfliktus közvetlen kockázatára, ugyanakkor több ponton emelkedő eszkalációs nyomás érzékelhető. A legfőbb kockázatot továbbra is az alacsony intenzitású, de…
+**Balkán:** A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, társadalmi feszültségek, kritikus… A jelenlegi folyamatok rövid távon nem utalnak fegyveres konfliktus közvetlen kockázatára, ugyanakkor több ponton emelkedő eszkalációs nyomás érzékelhető. A legfőbb kockázatot továbbra is az alacsony intenzitású, de…
 
-**Balkans:** A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, biztonságpolitikai és katonai… A jelenlegi folyamatok rövid távon nem utalnak fegyveres konfliktus közvetlen kockázatára, ugyanakkor több ponton emelkedő eszkalációs nyomás érzékelhető. A legfőbb kockázatot továbbra is az alacsony intenzitású, de…
+**Balkans:** A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, társadalmi feszültségek, kritikus… A jelenlegi folyamatok rövid távon nem utalnak fegyveres konfliktus közvetlen kockázatára, ugyanakkor több ponton emelkedő eszkalációs nyomás érzékelhető. A legfőbb kockázatot továbbra is az alacsony intenzitású, de…
 
-**Közép- és Kelet-Európa:** A helyi forrásokból érkező infrastruktúra- és biztonsági jelzések alapján a heti lokális nyomás legerősebben itt jelent meg: Poland: 1.8. A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati…
+**Közép- és Kelet-Európa:** A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati… A jelenlegi folyamatok rövid távon nem utalnak széles körű fegyveres eszkaláció közvetlen kockázatára, azonban a strukturális feszültségek tartósan fennmaradtak. A legfőbb kockázatot továbbra is a határbiztonsági…
 
-**Central and Eastern Europe:** A helyi forrásokból érkező infrastruktúra- és biztonsági jelzések alapján a heti lokális nyomás legerősebben itt jelent meg: Poland: 1.8. A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati…
+**Central and Eastern Europe:** A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati… A jelenlegi folyamatok rövid távon nem utalnak széles körű fegyveres eszkaláció közvetlen kockázatára, azonban a strukturális feszültségek tartósan fennmaradtak. A legfőbb kockázatot továbbra is a határbiztonsági…
 
 A jelenlegi trendek alapján rövid távon inkább tartós, alacsonyabb intenzitású, de politikailag érzékeny biztonsági környezet valószínűsíthető, mintsem hirtelen, minden térséget egyszerre érintő eszkaláció.
 
@@ -57,9 +57,9 @@ Political systems across the monitored regions show formal stability, yet polari
 
 ### Katonai és biztonsági helyzet / Military and Security Situation
 
-Balkán régióban azonosított események száma: **451**  
-Közép- és Kelet-Európában azonosított események száma: **3**  
-Közel-Kelethez kapcsolódó azonosított események száma: **90**
+Balkán régióban azonosított események száma: **520**  
+Közép- és Kelet-Európában azonosított események száma: **1**  
+Közel-Kelethez kapcsolódó azonosított események száma: **85**
 
 Az incidensek többsége továbbra is alacsony vagy közepes intenzitású biztonsági fejleményekhez, politikai feszültségekhez, lokalizált gócpontokhoz vagy stratégiai jelentőségű híralapú eseményekhez kapcsolódik.
 
@@ -67,35 +67,35 @@ Most detected items remain linked to low- or medium-intensity security developme
 
 ### Közel-Kelet / Middle East
 
-A monitoring rendszer az aktuális időszakban **90 közel-keleti eseményt** azonosított. Az események túlnyomó része hírforrásokon alapuló regionális jelzésként értelmezhető.
+A monitoring rendszer az aktuális időszakban **85 közel-keleti eseményt** azonosított. Az események túlnyomó része hírforrásokon alapuló regionális jelzésként értelmezhető.
 
-The monitoring system identified **90 Middle East-related events** in the current dataset. Most items can be interpreted as news-based regional signals.
+The monitoring system identified **85 Middle East-related events** in the current dataset. Most items can be interpreted as news-based regional signals.
 
 #### Kiemelt események / Highlighted events
 
-**Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters**  
-Dátum: **2026-12-07** | Helyszín: **Israel** | Forrás: **Reuters (via Google News)**  
-Az esemény **hír alapú regionális incidensjelzés** kategóriába sorolható, és a monitoring rendszer **0.55** bizalmi szint mellett kezelte. A rendelkezésre álló összefoglaló alapján ez egy **regionális fejlemény**, amely hozzájárul a térség folyamatos stratégiai bizonytalanságához. Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters
+**Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters**  
+Dátum: **2026-12-14** | Helyszín: **Middle East** | Forrás: **Reuters (via Google News)**  
+Az esemény **hír alapú regionális incidensjelzés** kategóriába sorolható, és a monitoring rendszer **0.55** bizalmi szint mellett kezelte. A rendelkezésre álló összefoglaló alapján ez egy **regionális fejlemény**, amely hozzájárul a térség folyamatos stratégiai bizonytalanságához. Oil rebounds from 4-month lows on continued attacks in Middle East Reuters
 
-**Israel's Eisenkot announces new government, set to unseat Netanyahu - Reuters**  
-Date: **2026-12-07** | Location: **Israel** | Source: **Reuters (via Google News)**  
-This event can be classified as a **news-based regional incident signal**, and it was handled by the monitoring system with a confidence level of **0.55**. Based on the available summary, this is a **political** development contributing to the region's continued strategic uncertainty. Israel's Eisenkot announces new government, set to unseat Netanyahu Reuters
+**Oil rebounds from 4-month lows on continued attacks in Middle East - Reuters**  
+Date: **2026-12-14** | Location: **Middle East** | Source: **Reuters (via Google News)**  
+This event can be classified as a **news-based regional incident signal**, and it was handled by the monitoring system with a confidence level of **0.55**. Based on the available summary, this is a **military** development contributing to the region's continued strategic uncertainty. Oil rebounds from 4-month lows on continued attacks in Middle East Reuters
 
-**Iran says internal divisions not in Lebanon's interest - Reuters**  
-Dátum: **2026-12-07** | Helyszín: **Lebanon** | Forrás: **Reuters (via Google News)**  
-Az esemény **hír alapú regionális incidensjelzés** kategóriába sorolható, és a monitoring rendszer **0.55** bizalmi szint mellett kezelte. A rendelkezésre álló összefoglaló alapján ez egy **egyéb regionális fejlemény**, amely hozzájárul a térség folyamatos stratégiai bizonytalanságához. Iran says internal divisions not in Lebanon's interest Reuters
+**Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters**  
+Dátum: **2026-12-14** | Helyszín: **Lebanon** | Forrás: **Reuters (via Google News)**  
+Az esemény **hír alapú regionális incidensjelzés** kategóriába sorolható, és a monitoring rendszer **0.55** bizalmi szint mellett kezelte. A rendelkezésre álló összefoglaló alapján ez egy **egyéb regionális fejlemény**, amely hozzájárul a térség folyamatos stratégiai bizonytalanságához. Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread Reuters
 
-**Iran says internal divisions not in Lebanon's interest - Reuters**  
-Date: **2026-12-07** | Location: **Lebanon** | Source: **Reuters (via Google News)**  
-This event can be classified as a **news-based regional incident signal**, and it was handled by the monitoring system with a confidence level of **0.55**. Based on the available summary, this is a **other** development contributing to the region's continued strategic uncertainty. Iran says internal divisions not in Lebanon's interest Reuters
+**Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters**  
+Date: **2026-12-14** | Location: **Lebanon** | Source: **Reuters (via Google News)**  
+This event can be classified as a **news-based regional incident signal**, and it was handled by the monitoring system with a confidence level of **0.55**. Based on the available summary, this is a **other** development contributing to the region's continued strategic uncertainty. Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread Reuters
 
-**Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters**  
-Dátum: **2026-12-07** | Helyszín: **Riyadh** | Forrás: **Reuters (via Google News)**  
-Az esemény **hír alapú regionális incidensjelzés** kategóriába sorolható, és a monitoring rendszer **0.55** bizalmi szint mellett kezelte. A rendelkezésre álló összefoglaló alapján ez egy **regionális fejlemény**, amely hozzájárul a térség folyamatos stratégiai bizonytalanságához. Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack Reuters
+**Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters**  
+Dátum: **2026-12-14** | Helyszín: **Iran** | Forrás: **Reuters (via Google News)**  
+Az esemény **hír alapú regionális incidensjelzés** kategóriába sorolható, és a monitoring rendszer **0.55** bizalmi szint mellett kezelte. A rendelkezésre álló összefoglaló alapján ez egy **regionális fejlemény**, amely hozzájárul a térség folyamatos stratégiai bizonytalanságához. Iran's IRGC says it targeted US drone communication centre in Kuwait Reuters
 
-**Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack - Reuters**  
-Date: **2026-12-07** | Location: **Riyadh** | Source: **Reuters (via Google News)**  
-This event can be classified as a **news-based regional incident signal**, and it was handled by the monitoring system with a confidence level of **0.55**. Based on the available summary, this is a **military** development contributing to the region's continued strategic uncertainty. Riyadh's iconic Faisaliah Tower struck by drone in Houthi attack Reuters
+**Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters**  
+Date: **2026-12-14** | Location: **Iran** | Source: **Reuters (via Google News)**  
+This event can be classified as a **news-based regional incident signal**, and it was handled by the monitoring system with a confidence level of **0.55**. Based on the available summary, this is a **military** development contributing to the region's continued strategic uncertainty. Iran's IRGC says it targeted US drone communication centre in Kuwait Reuters
 
 
 
@@ -128,49 +128,49 @@ The most significant current risk lies in the simultaneous presence of political
 
 **Nyugat-Balkán heti biztonsági brief**
 
-<p>A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, biztonságpolitikai és katonai érzékenységek, kritikus infrastruktúrához kapcsolódó sérülékenységek határozzák meg. A vizsgált időszakban nem történt olyan esemény, amely alapjaiban változtatta volna meg a régió biztonsági dinamikáját, ugyanakkor lokális incidensek és eszkalációs kockázatok megfigyelhetők voltak.</p> <p>Szerbia: Szerbia esetében a belpolitikai folyamatok továbbra is jelentős hatást gyakorolnak a…
+<p>A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, társadalmi feszültségek, kritikus infrastruktúrához kapcsolódó sérülékenységek határozzák meg. A vizsgált időszakban nem történt olyan esemény, amely alapjaiban változtatta volna meg a régió biztonsági dinamikáját, ugyanakkor lokális incidensek és eszkalációs kockázatok megfigyelhetők voltak.</p> <p>Szerbia: Szerbia esetében a belpolitikai folyamatok továbbra is jelentős hatást gyakorolnak a biztonsági…
 
-<p>A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, biztonságpolitikai és katonai érzékenységek, kritikus infrastruktúrához kapcsolódó sérülékenységek határozzák meg. A vizsgált időszakban nem történt olyan esemény, amely alapjaiban változtatta volna meg a régió biztonsági dinamikáját, ugyanakkor lokális incidensek és eszkalációs kockázatok megfigyelhetők voltak.</p> <p>Szerbia: Szerbia esetében a belpolitikai folyamatok továbbra is jelentős hatást gyakorolnak a…
+<p>A Nyugat-Balkán biztonsági helyzete az elmúlt héten összességében fokozódó feszültségekkel terhelt képet mutatott. A térségben zajló folyamatokat továbbra is politikai instabilitás, társadalmi feszültségek, kritikus infrastruktúrához kapcsolódó sérülékenységek határozzák meg. A vizsgált időszakban nem történt olyan esemény, amely alapjaiban változtatta volna meg a régió biztonsági dinamikáját, ugyanakkor lokális incidensek és eszkalációs kockázatok megfigyelhetők voltak.</p> <p>Szerbia: Szerbia esetében a belpolitikai folyamatok továbbra is jelentős hatást gyakorolnak a biztonsági…
 
-A régióban mért összesített heti eseménymennyiség: **451**. A legmagasabb súlyozott országkitettségek: **Albania (53.3), Kosovo (28.6), Bosnia and Herzegovina (22.9)**.
+A régióban mért összesített heti eseménymennyiség: **520**. A legmagasabb súlyozott országkitettségek: **Albania (61.1), Kosovo (45.5), Serbia (41.9)**.
 
-Total weekly event volume in the region: **451**. Highest weighted country exposures: **Albania (53.3), Kosovo (28.6), Bosnia and Herzegovina (22.9)**.
+Total weekly event volume in the region: **520**. Highest weighted country exposures: **Albania (61.1), Kosovo (45.5), Serbia (41.9)**.
 
-Forrásösszetétel: GDELT: 440, RSS: 11.
+Forrásösszetétel: GDELT: 497, RSS: 22, USGS: 1.
 
-Source composition: GDELT: 440, RSS: 11.
+Source composition: GDELT: 497, RSS: 22, USGS: 1.
 
 **Kockázati értékelés:** A jelenlegi folyamatok rövid távon nem utalnak fegyveres konfliktus közvetlen kockázatára, ugyanakkor több ponton emelkedő eszkalációs nyomás érzékelhető. A legfőbb kockázatot továbbra is az alacsony intenzitású, de tartós politikai krízisek jelentik. A dezinformációs tevékenység és a polarizált médiakörnyezet növeli a társadalmi feszültségeket.
 
 **Risk assessment:** A jelenlegi folyamatok rövid távon nem utalnak fegyveres konfliktus közvetlen kockázatára, ugyanakkor több ponton emelkedő eszkalációs nyomás érzékelhető. A legfőbb kockázatot továbbra is az alacsony intenzitású, de tartós politikai krízisek jelentik. A dezinformációs tevékenység és a polarizált médiakörnyezet növeli a társadalmi feszültségeket.
 
-**Rövid távú előretekintés:** Rövid távon nem várható jelentős változás a biztonsági helyzetben, azonban a jelenlegi trendek fennmaradása esetén fokozatos romlás valószínűsíthető. A következő időszak kulcskérdése a szerb–koszovói párbeszéd alakulása lesz. A nemzetközi közösség szerepvállalása továbbra is elengedhetetlen a status quo fenntartásához.
+**Rövid távú előretekintés:** Rövid távon nem várható jelentős változás a biztonsági helyzetben, ugyanakkor több törékeny politikai és társadalmi dinamika továbbra is fennmarad. A következő időszak kulcskérdése a szerb–koszovói párbeszéd alakulása lesz. A nemzetközi közösség szerepvállalása továbbra is elengedhetetlen a status quo fenntartásához.
 
-**Short-term outlook:** Rövid távon nem várható jelentős változás a biztonsági helyzetben, azonban a jelenlegi trendek fennmaradása esetén fokozatos romlás valószínűsíthető. A következő időszak kulcskérdése a szerb–koszovói párbeszéd alakulása lesz. A nemzetközi közösség szerepvállalása továbbra is elengedhetetlen a status quo fenntartásához.
+**Short-term outlook:** Rövid távon nem várható jelentős változás a biztonsági helyzetben, ugyanakkor több törékeny politikai és társadalmi dinamika továbbra is fennmarad. A következő időszak kulcskérdése a szerb–koszovói párbeszéd alakulása lesz. A nemzetközi közösség szerepvállalása továbbra is elengedhetetlen a status quo fenntartásához.
 
 ### Közép- és Kelet-Európa
 
 **Közép–Kelet-Európa heti biztonsági brief**
 
-<p>A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati feszültségek, katonai és elrettentési dimenziók erősödése, energetikai és kritikus infrastruktúra-kitettség határozták meg. A vizsgált időszakban nem történt olyan egyedi esemény, amely alapjaiban alakította volna át a teljes térség biztonsági szerkezetét, ugyanakkor a feszültségek több ponton továbbra is fennmaradtak.</p> <p>Hungary: Magyarország esetében a heti jelzések alapján…
+<p>A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati feszültségek, társadalmi elégedetlenség és tiltakozási potenciál, energetikai és kritikus infrastruktúra-kitettség határozták meg. A vizsgált időszakban nem történt olyan egyedi esemény, amely alapjaiban alakította volna át a teljes térség biztonsági szerkezetét, ugyanakkor a feszültségek több ponton továbbra is fennmaradtak.</p> <p>Hungary: Magyarország esetében a heti jelzések…
 
-<p>A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati feszültségek, katonai és elrettentési dimenziók erősödése, energetikai és kritikus infrastruktúra-kitettség határozták meg. A vizsgált időszakban nem történt olyan egyedi esemény, amely alapjaiban alakította volna át a teljes térség biztonsági szerkezetét, ugyanakkor a feszültségek több ponton továbbra is fennmaradtak.</p> <p>Hungary: Magyarország esetében a heti jelzések alapján…
+<p>A közép– és kelet-európai térség biztonsági helyzete az elmúlt héten összességében alapvetően stabil, de több ponton érzékeny képet mutatott. A regionális dinamikát elsősorban politikai instabilitás és kormányzati feszültségek, társadalmi elégedetlenség és tiltakozási potenciál, energetikai és kritikus infrastruktúra-kitettség határozták meg. A vizsgált időszakban nem történt olyan egyedi esemény, amely alapjaiban alakította volna át a teljes térség biztonsági szerkezetét, ugyanakkor a feszültségek több ponton továbbra is fennmaradtak.</p> <p>Hungary: Magyarország esetében a heti jelzések…
 
-A régióban mért összesített heti eseménymennyiség: **3**. A legmagasabb súlyozott országkitettségek: **Hungary (47.2), Poland (7.9), Romania (3.4)**.
+A régióban mért összesített heti eseménymennyiség: **1**. A legmagasabb súlyozott országkitettségek: **Poland (9.2), Hungary (4.1), Romania (1.9)**.
 
-Total weekly event volume in the region: **3**. Highest weighted country exposures: **Hungary (47.2), Poland (7.9), Romania (3.4)**.
+Total weekly event volume in the region: **1**. Highest weighted country exposures: **Poland (9.2), Hungary (4.1), Romania (1.9)**.
 
-Forrásösszetétel: DIRECT_FEED: 3.
+Forrásösszetétel: DIRECT_FEED: 1.
 
-Source composition: DIRECT_FEED: 3.
+Source composition: DIRECT_FEED: 1.
 
 **Kockázati értékelés:** A jelenlegi folyamatok rövid távon nem utalnak széles körű fegyveres eszkaláció közvetlen kockázatára, azonban a strukturális feszültségek tartósan fennmaradtak. A legfőbb kockázatot továbbra is a határbiztonsági incidensek, az energetikai sérülékenységek, a dezinformáció és a belpolitikai polarizáció együttes hatása jelenti. A magas érzékenységű peremterületeken a lokális nyomáspontok gyorsan regionális figyelmet…
 
 **Risk assessment:** A jelenlegi folyamatok rövid távon nem utalnak széles körű fegyveres eszkaláció közvetlen kockázatára, azonban a strukturális feszültségek tartósan fennmaradtak. A legfőbb kockázatot továbbra is a határbiztonsági incidensek, az energetikai sérülékenységek, a dezinformáció és a belpolitikai polarizáció együttes hatása jelenti. A magas érzékenységű peremterületeken a lokális nyomáspontok gyorsan regionális figyelmet…
 
-**Rövid távú előretekintés:** Rövid távon nem várható a regionális helyzet gyökeres átalakulása, ugyanakkor több törékeny politikai és biztonságpolitikai dinamika továbbra is fennmarad. A következő időszak kulcskérdése várhatóan az energia- és belpolitikai sérülékenységek összekapcsolódása lesz. Az események folyamatos monitorozása továbbra is indokolt, különösen a magas érzékenységű határtérségekben és az energetikai kapcsolódási pontokon.
+**Rövid távú előretekintés:** Rövid távon nem várható a regionális helyzet gyökeres átalakulása, ugyanakkor több törékeny politikai és biztonságpolitikai dinamika továbbra is fennmarad. A következő időszak kulcskérdése várhatóan a keleti peremterületek biztonságpolitikai terheltsége lesz. Az események folyamatos monitorozása továbbra is indokolt, különösen a magas érzékenységű határtérségekben és az energetikai kapcsolódási pontokon.
 
-**Short-term outlook:** Rövid távon nem várható a regionális helyzet gyökeres átalakulása, ugyanakkor több törékeny politikai és biztonságpolitikai dinamika továbbra is fennmarad. A következő időszak kulcskérdése várhatóan az energia- és belpolitikai sérülékenységek összekapcsolódása lesz. Az események folyamatos monitorozása továbbra is indokolt, különösen a magas érzékenységű határtérségekben és az energetikai kapcsolódási pontokon.
+**Short-term outlook:** Rövid távon nem várható a regionális helyzet gyökeres átalakulása, ugyanakkor több törékeny politikai és biztonságpolitikai dinamika továbbra is fennmarad. A következő időszak kulcskérdése várhatóan a keleti peremterületek biztonságpolitikai terheltsége lesz. Az események folyamatos monitorozása továbbra is indokolt, különösen a magas érzékenységű határtérségekben és az energetikai kapcsolódási pontokon.
 
 
 ---
@@ -179,46 +179,38 @@ Source composition: DIRECT_FEED: 3.
 ## Regional Hotspots
 
 ### Balkán
+**City of Belgrade, Serbia**  
+Az elmúlt időszak fejleményei alapján City of Belgrade, Serbia térségében újonnan megjelent aktivitás rajzolódik ki. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **n.a.**, míg a hotspot intenzitási pontszáma **21.603**. A jelenlegi jelzések elsődlegesen **vegyes vagy korlátozottan azonosítható jelzés** formájában jelentkeznek.  
+Jelzés típusa: **Vegyes / Mixed**. A rövid távú kilátások alapján a térség továbbra is releváns fókuszpont maradhat a regionális monitoring számára.
+
+**City of Belgrade, Serbia**  
+Recent developments suggest that newly emerging activity is visible in the City of Belgrade, Serbia area. The monitoring system detected limited but relevant activity, while the change in activity reached **n.a.** and the hotspot intensity score stands at **21.603**. Current signals are primarily identified as **mixed or weakly identifiable signal**.  
+Signal type: **Vegyes / Mixed**. Based on current trends, the location is likely to remain a relevant focal point for regional monitoring in the short term.
+
 **Regional Unit of East Attica, Greece**  
-Az elmúlt időszak fejleményei alapján Regional Unit of East Attica, Greece térségében növekvő aktivitás figyelhető meg. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **395.9%**, míg a hotspot intenzitási pontszáma **23.899**. A jelenlegi jelzések elsődlegesen **hír- és politikai-biztonsági monitorozási jelzés** formájában jelentkeznek.  
+Az elmúlt időszak fejleményei alapján Regional Unit of East Attica, Greece térségében növekvő aktivitás figyelhető meg. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **440.7%**, míg a hotspot intenzitási pontszáma **21.488**. A jelenlegi jelzések elsődlegesen **hír- és politikai-biztonsági monitorozási jelzés** formájában jelentkeznek.  
 Jelzés típusa: **Politikai / biztonsági incidensjelzés / Political-security incident signal**. A rövid távú kilátások alapján a térség továbbra is releváns fókuszpont maradhat a regionális monitoring számára.
 
 **Regional Unit of East Attica, Greece**  
-Recent developments suggest that an upward trend in activity can be observed in the Regional Unit of East Attica, Greece area. The monitoring system detected limited but relevant activity, while the change in activity reached **395.9%** and the hotspot intensity score stands at **23.899**. Current signals are primarily identified as **news and political-security monitoring signal**.  
+Recent developments suggest that an upward trend in activity can be observed in the Regional Unit of East Attica, Greece area. The monitoring system detected limited but relevant activity, while the change in activity reached **440.7%** and the hotspot intensity score stands at **21.488**. Current signals are primarily identified as **news and political-security monitoring signal**.  
 Signal type: **Politikai / biztonsági incidensjelzés / Political-security incident signal**. Based on current trends, the location is likely to remain a relevant focal point for regional monitoring in the short term.
 
 **Phthiotis Regional Unit, Greece**  
-Az elmúlt időszak fejleményei alapján Phthiotis Regional Unit, Greece térségében növekvő aktivitás figyelhető meg. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **353.6%**, míg a hotspot intenzitási pontszáma **14.157**. A jelenlegi jelzések elsődlegesen **hír- és politikai-biztonsági monitorozási jelzés** formájában jelentkeznek.  
+Az elmúlt időszak fejleményei alapján Phthiotis Regional Unit, Greece térségében növekvő aktivitás figyelhető meg. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **492.5%**, míg a hotspot intenzitási pontszáma **16.859**. A jelenlegi jelzések elsődlegesen **hír- és politikai-biztonsági monitorozási jelzés** formájában jelentkeznek.  
 Jelzés típusa: **Politikai / biztonsági incidensjelzés / Political-security incident signal**. A rövid távú kilátások alapján a térség továbbra is releváns fókuszpont maradhat a regionális monitoring számára.
 
 **Phthiotis Regional Unit, Greece**  
-Recent developments suggest that an upward trend in activity can be observed in the Phthiotis Regional Unit, Greece area. The monitoring system detected limited but relevant activity, while the change in activity reached **353.6%** and the hotspot intensity score stands at **14.157**. Current signals are primarily identified as **news and political-security monitoring signal**.  
-Signal type: **Politikai / biztonsági incidensjelzés / Political-security incident signal**. Based on current trends, the location is likely to remain a relevant focal point for regional monitoring in the short term.
-
-**Harghita, Romania**  
-Az elmúlt időszak fejleményei alapján Harghita, Romania térségében növekvő aktivitás figyelhető meg. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **406.7%**, míg a hotspot intenzitási pontszáma **14.146**. A jelenlegi jelzések elsődlegesen **hír- és politikai-biztonsági monitorozási jelzés** formájában jelentkeznek.  
-Jelzés típusa: **Politikai / biztonsági incidensjelzés / Political-security incident signal**. A rövid távú kilátások alapján a térség továbbra is releváns fókuszpont maradhat a regionális monitoring számára.
-
-**Harghita, Romania**  
-Recent developments suggest that an upward trend in activity can be observed in the Harghita, Romania area. The monitoring system detected limited but relevant activity, while the change in activity reached **406.7%** and the hotspot intensity score stands at **14.146**. Current signals are primarily identified as **news and political-security monitoring signal**.  
+Recent developments suggest that an upward trend in activity can be observed in the Phthiotis Regional Unit, Greece area. The monitoring system detected limited but relevant activity, while the change in activity reached **492.5%** and the hotspot intensity score stands at **16.859**. Current signals are primarily identified as **news and political-security monitoring signal**.  
 Signal type: **Politikai / biztonsági incidensjelzés / Political-security incident signal**. Based on current trends, the location is likely to remain a relevant focal point for regional monitoring in the short term.
 
 
 ### Közép- és Kelet-Európa
 **Kutno County, Poland**  
-Az elmúlt időszak fejleményei alapján Kutno County, Poland térségében újonnan megjelent aktivitás rajzolódik ki. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **n.a.**, míg a hotspot intenzitási pontszáma **1.956**. A jelenlegi jelzések elsődlegesen **közvetlen feed-alapú incidensjelzés** formájában jelentkeznek.  
+Az elmúlt időszak fejleményei alapján Kutno County, Poland térségében újonnan megjelent aktivitás rajzolódik ki. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **n.a.**, míg a hotspot intenzitási pontszáma **0.464**. A jelenlegi jelzések elsődlegesen **közvetlen feed-alapú incidensjelzés** formájában jelentkeznek.  
 Jelzés típusa: **Feed-alapú incidensgóc / Direct-feed incident hotspot**. A rövid távú kilátások alapján a térség továbbra is releváns fókuszpont maradhat a regionális monitoring számára.
 
 **Kutno County, Poland**  
-Recent developments suggest that newly emerging activity is visible in the Kutno County, Poland area. The monitoring system detected limited but relevant activity, while the change in activity reached **n.a.** and the hotspot intensity score stands at **1.956**. Current signals are primarily identified as **direct-feed based incident signal**.  
-Signal type: **Feed-alapú incidensgóc / Direct-feed incident hotspot**. Based on current trends, the location is likely to remain a relevant focal point for regional monitoring in the short term.
-
-**Ida-Viru County, Estonia**  
-Az elmúlt időszak fejleményei alapján Ida-Viru County, Estonia térségében újonnan megjelent aktivitás rajzolódik ki. A monitoring rendszer korlátozott, de releváns aktivitást azonosított, az aktivitásváltozás mértéke **n.a.**, míg a hotspot intenzitási pontszáma **0.332**. A jelenlegi jelzések elsődlegesen **közvetlen feed-alapú incidensjelzés** formájában jelentkeznek.  
-Jelzés típusa: **Feed-alapú incidensgóc / Direct-feed incident hotspot**. A rövid távú kilátások alapján a térség továbbra is releváns fókuszpont maradhat a regionális monitoring számára.
-
-**Ida-Viru County, Estonia**  
-Recent developments suggest that newly emerging activity is visible in the Ida-Viru County, Estonia area. The monitoring system detected limited but relevant activity, while the change in activity reached **n.a.** and the hotspot intensity score stands at **0.332**. Current signals are primarily identified as **direct-feed based incident signal**.  
+Recent developments suggest that newly emerging activity is visible in the Kutno County, Poland area. The monitoring system detected limited but relevant activity, while the change in activity reached **n.a.** and the hotspot intensity score stands at **0.464**. Current signals are primarily identified as **direct-feed based incident signal**.  
 Signal type: **Feed-alapú incidensgóc / Direct-feed incident hotspot**. Based on current trends, the location is likely to remain a relevant focal point for regional monitoring in the short term.
 
 
